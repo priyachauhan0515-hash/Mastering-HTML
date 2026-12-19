@@ -1,0 +1,44 @@
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    color: darkblue;
+}
+
+/* Margin */
+.margin {
+    background-color: #FFD966;
+    padding: 30px;
+    margin: 30px auto;
+    width: 400px;
+}
+
+/* Border */
+.border {
+    background-color: #F4CCCC;
+    border: 5px solid red;
+    padding: 25px;
+}
+
+/* Padding */
+.padding {
+    background-color: #D9EAD3;
+    padding: 25px;
+}
+
+/* Content */
+.content {
+    background-color: #9FC5E8;
+    padding: 20px;
+}
+
+/* Subheadings */
+h2 {
+    color: black;
+}

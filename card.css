@@ -1,0 +1,96 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main ID Card */
+.id-card {
+    width: 320px;
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 15px;
+}
+
+/* College Header */
+.college-header {
+    text-align: center;
+    background-color: navy;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.college-header h2 {
+    font-size: 22px;
+}
+
+.college-header p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+.college-header h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Student Photo */
+.student-photo {
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+
+.student-photo img {
+    width: 100px;
+    height: 110px;
+    border: 2px solid navy;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Student Details */
+.student-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid lightgray;
+    padding: 5px;
+}
+
+.detail-row span {
+    font-weight: bold;
+    color: navy;
+}
+
+.detail-row p {
+    color: black;
+}
+
+/* Footer */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}

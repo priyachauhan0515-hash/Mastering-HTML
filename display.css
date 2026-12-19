@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: darkblue;
+}
+
+/* Block */
+.block {
+    display: block;
+    background-color: lightblue;
+    padding: 15px;
+    margin: 5px;
+}
+
+/* Inline */
+.inline {
+    display: inline;
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+/* Inline-block */
+.inline-block {
+    display: inline-block;
+    background-color: orange;
+    width: 120px;
+    height: 60px;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* Flex */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+.flex-container div {
+    background-color: coral;
+    padding: 20px;
+}
